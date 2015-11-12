@@ -1,4 +1,3 @@
-# Recent Changes
 Here you can find a list of recent changes in the code for Q OS that is available by downloading the repository or using the Clone in Desktop feature in GitHub.
 
 **Update 1**
