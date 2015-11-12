@@ -1,5 +1,11 @@
 Here you can find a list of recent changes in the code for Q OS that is available by downloading the repository or using the Clone in Desktop feature in GitHub.
 
+**Update 1.2**
+* Fixed an issue with the nano interface not working as expected after it's first usage
+
+**Update 1.1**
+* Fixed an issue with no text being displayed in the Q OS Terminal screen
+
 **Update 1**
 * Improved the nano text editor by adding support for writing multiple lines of text, adding a way to close the nano session properly (Press Control) and fixed the issue with the top and bottom areas of the nano editor not displaying properly.
 * Added new variables in uint8 form to detect when a nano session is open and if it is then the enter and control keys are used to make a new line and terminate the open nano session respectively. When a nano session is not open then the enter and control keys will execute the current command written in the Q Terminal and display a warning message that control is not properly implemented yet respectively.
