@@ -1,0 +1,15 @@
+# Recent Changes
+Here you can find a list of recent changes in the code for Q OS that is available by downloading the repository or using the Clone in Desktop feature in GitHub.
+
+**Update 1**
+* Improved the nano text editor by adding support for writing multiple lines of text, adding a way to close the nano session properly (Press Control) and fixed the issue with the top and bottom areas of the nano editor not displaying properly.
+* Added new variables in uint8 form to detect when a nano session is open and if it is then the enter and control keys are used to make a new line and terminate the open nano session respectively. When a nano session is not open then the enter and control keys will execute the current command written in the Q Terminal and display a warning message that control is not properly implemented yet respectively.
+* Fixed the issue with the Welcome to Q OS text not formatting correctly by adding white-space at the end of the Welcome to Q OS line.
+* Fixed the issue where the first command you enter will not work regardless of what you enter.
+
+**Initial Commit**
+* You are able to load the OS using the qemu visualiser but since no boot-loader is present yet it will not run on an actual PC
+* The OS can be built by executing build.sh. Makefile implementation coming soon.
+* The kernel is currently written in a mix of Assembly and C.
+* You can enter commands in the Q OS Shell but it only supports 'nano' and 'help' at the moment, with a very buggy interface for the nano text editor that is not fully implemented yet
+* When you first boot into Q OS you get a message saying Welcome to Q OS.
