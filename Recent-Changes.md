@@ -2,10 +2,16 @@ Here you can find a list of recent changes in the code for Q OS that is availabl
 
 Every day that changes are made to the Q OS code is considered an Update. So Update 1 would be the first day of development and Update 3843 would be the 3843rd day. A decimal point after an update number indicates a patch made the same day as a Update. So Update 3.4 would be the 4th patch made on the 3rd day, and Update 38431.483 would be the 483rd patch on the 38431st day.
 
+**Update 2.1**
+* The arrow key navigation in the <code>writer</code> interface is now fixed for up and down navigation
+* Added new operand to the <code>clear</code> command so that <code>clear -i</code> will now clear the screen but still show the Welcome to Q OS text.
+* Fixed the help dialog to include the new <code>writer</code> command
+
 **Update 2**
 * The <code>nano</code> command has been replaced by <code>writer</code>
 * The <code>writer</code> window is meant to display the contents it had when you last used it but this dosen't seem to be a very reliable feature right now...
 * New colour scheme
+* New <code>clear</code> command
 
 **Update 1.3**
 * The Q Kernel command prompt now shows after closing a nano session using the Control key
