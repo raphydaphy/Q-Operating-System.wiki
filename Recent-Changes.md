@@ -2,26 +2,31 @@ Here you can find a list of recent changes in the code for Q OS that is availabl
 
 Every day that changes are made to the Q OS code is considered an Update. So Update 1 would be the first day of development and Update 3843 would be the 3843rd day. A decimal point after an update number indicates a patch made the same day as a Update. So Update 3.4 would be the 4th patch made on the 3rd day, and Update 38431.483 would be the 483rd patch on the 38431st day.
 
+**Update 2.2**
+* When clearing the screen using the <code>clear</code> or <code>clear -i</code>, or by exiting the Writer interface by pressing Control, the entire screen is now cleared where before the 25th line was not cleared and was also very difficulty to modify and write text on in the Writer interface.
+* There is now a new interface for the Writer text editor that includes a similar header to the Welcome to Q OS screen
+
+
 **Update 2.1**
-* The arrow key navigation in the <code>writer</code> interface is now fixed for up and down navigation
+* The arrow key navigation in the <code>writer</code> interface is now fixed for up and down navigation.
 * Added new operand to the <code>clear</code> command so that <code>clear -i</code> will now clear the screen but still show the Welcome to Q OS text.
-* Fixed the help dialog to include the new <code>writer</code> command
+* Fixed the help dialog to include the new <code>writer</code> command.
 
 **Update 2**
-* The <code>nano</code> command has been replaced by <code>writer</code>
+* The <code>nano</code> command has been replaced by <code>writer</code>.
 * The <code>writer</code> window is meant to display the contents it had when you last used it but this dosen't seem to be a very reliable feature right now...
-* New colour scheme
-* New <code>clear</code> command
+* New colour scheme.
+* New <code>clear</code> command.
 
 **Update 1.3**
-* The Q Kernel command prompt now shows after closing a nano session using the Control key
-* You no longer need to put a space at the end of each command
+* The Q Kernel command prompt now shows after closing a nano session using the Control key.
+* You no longer need to put a space at the end of each command.
 
 **Update 1.2**
-* Fixed an issue with the nano interface not working as expected after it's first usage
+* Fixed an issue with the nano interface not working as expected after it's first usage.
 
 **Update 1.1**
-* Fixed an issue with no text being displayed in the Q OS Terminal screen
+* Fixed an issue with no text being displayed in the Q OS Terminal screen.
 
 **Update 1**
 * Improved the nano text editor by adding support for writing multiple lines of text, adding a way to close the nano session properly (Press Control) and fixed the issue with the top and bottom areas of the nano editor not displaying properly.
