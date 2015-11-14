@@ -5,6 +5,7 @@ Every day that changes are made to the Q OS code is considered an Update. So Upd
 **Update 3.2**
 * Completely Non-Functional OS Bug Fixed
 * You must run the OS in <code>virtualbox</code> or direct through a bootloader (not present in master branch), <code>qemu</code> is broken for no apparent reason
+* Most filenames have been changed for much better readability, for example string.h is now stringUtils.h
 
 **Update 3.1**
 * All the header files in /inc/ now have there own respective .c files for better code managment
