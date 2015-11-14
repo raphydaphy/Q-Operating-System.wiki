@@ -2,6 +2,9 @@ Here you can find a list of recent changes in the code for Q OS that is availabl
 
 Every day that changes are made to the Q OS code is considered an Update. So Update 1 would be the first day of development and Update 3843 would be the 3843rd day. A decimal point after an update number indicates a patch made the same day as a Update. So Update 3.4 would be the 4th patch made on the 3rd day, and Update 38431.483 would be the 483rd patch on the 38431st day.
 
+**Update 3**
+* Fixed the issue with users being able to delete the command prompt line, <code>Q-Kernel>  </code>
+
 **Update 2.2**
 * When clearing the screen using the <code>clear</code> or <code>clear -i</code>, or by exiting the Writer interface by pressing Control, the entire screen is now cleared where before the 25th line was not cleared and was also very difficulty to modify and write text on in the Writer interface.
 * There is now a new interface for the Writer text editor that includes a similar header to the Welcome to Q OS screen
