@@ -110,6 +110,3 @@ This is a complex function that will return the value in a port that you specify
 ### outportb
 
 This is a assembly based function that lets you put data into a specified port.
-
-
-**None of the function definitions are finished except strlength at this point in time**
