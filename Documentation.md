@@ -67,4 +67,49 @@ The strlength function works by creating a <code>uint16</code> variable called <
 
 The strEql is a very powerful, simple and effective function contained in <code>stringUtils.c</code> and declared in <code>stringUtils.h</code>. It is used to compare two strings and returns <code>1</code> when they are equal and <code>0</code> if they are not equal.
 
-**this section is not finished**
+### clearLine
+
+The clearLine function clears the specified line.
+
+### updateCursor
+
+updateCursor is used to make sure that the cursor is at the current position defined by <code>cursorX</code> and <code>cursorY</code>.
+
+### clearScreen
+
+The clearScreen command simply loops through each line number using the clearLine command to clear all text on the screen.
+
+### scrollUp
+
+The scrollUp command moves the text on the screen up by the amount of lines specified in brackets.
+
+### newLineCheck
+
+This function just checks if the cursor is off the screen, and if it is then it executes <code>scrollUp(1)</code> to move the text up one line.
+
+### printch
+
+This function is used to print a single character to the screen. It has two required inputs and can be used like this: <code>printch('A',0x0F);</code>. Writing that exact code would print the letter A in white at the current position of the cursor, which you can modify by changing the values of <code>cursorX</code> and <code>cursorY</code>.
+
+### print
+
+The print function can be used to print any amount of characters to the screen in the colour you want. It is invoked using: <code>print("Enter some text to print to the screen",0x3A);<.code>. That example would print <code>Enter some text to print to the screen</code> at the current cursorX and cursorY position in the hexadecimal colour 0x3A. You can specify any 8-bit hex colour and also any text you want.
+
+The <code>print</code> function theoretically supports any characters in the current Unicode character subset but some may display differently on different systems.
+
+### readStr
+
+Used to get input from the end user in a text based form, <code>readStr()</code> will initiate a blinking cursor and allow the user to type using an attached keyboard and receive input on the screen. <code>readStr()</code> returns a string output, so you can, for example, use: <code>string myCoolString = readStr();</code> to create a string variable called <code>myCoolString</code> that is equal to whatever the user types. 
+
+If you set the <code>writing</code> variable to <code>1</code> before running the <code>readStr();</code> function, the enter key will have a different functionality, creating new lines instead of finishing executing the command and returning the output into the specified string if applicable. When <code>writing</code> is equal to <code>1</code>, the only way to exit the <code>readStr();</code> function is by pressing the Control key.
+
+### inportb
+
+This is a complex function that will return the value in a port that you specify.
+
+### outportb
+
+This is a assembly based function that lets you put data into a specified port.
+
+
+**None of the function definitions are finished except strlength at this point in time**
