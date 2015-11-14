@@ -41,3 +41,30 @@ To summarize, f you are adding a new function to stringUtils.c, it should do som
 This is obviously the most important file in the Q OS master branch currently because without it there would simply be no OS. Most code should be written here if it is not a function but instead it is using functions to do things at an OS level.
 
 The only thing that should, under almost any circumstances, **not** be written in kernel.c, are functions. There are already four different files that are described in detail above that should be contain functions and kernel.c is specifically to use the functions that already exist and not create more.
+
+## Currently Existing Functions
+
+At this point in time, just after the push of Update 3.2, there is a total of 12 unique functions across the entire code for Q OS. In this section each of them are described in detail so that developers of Q OS can use them without studying the source code. 
+
+If you are writing a new function for Q OS in a forked version of the master branch, please create a subsection here that goes into detail about what your function does, how to use it and (briefly), why it works.
+
+### strlength
+
+This is one of the simplest functions in Q OS at the moment with the sole purpose of returning the length of the specified string. It is declared in <code>stringUtils.h</code> and initialised in <code>stringUtils.c</code>. To use the function, simply use <code>strlength(string ch)</code>, replacing <code>string ch</code> with the string you want to get the length of. For example, to get the length of a string called <code>myString</code> which must be previously declared and initialised, you can use <code>strlength(myString);</code>. To get the length of a string that you want to hard code into the output, you can for example do this: <code>strlength("This is the string that we will get the length of");</code>. There is little purpose in doing this because you can just specify the length of the string if it will always be the same, but it works nevertheless.
+
+Because strlength returns an integer, you can use it to set any integer type variable to the length of the string you are assessing. For this usage, you will need to create or use a pre-existing integer to store the length of the string you want to evaluate and you will need to use a pre-existing string type variable to assess the length of. Assuming we want to find the length of <code>myAwesomeString</code> and store it in the integer value <code>aCoolInt</code> which does not already exist, we can simply enter this line of code: <code>uint8 aCoolInt = strlength(myAwesomeString);</code>.
+
+The strlength function works by creating a <code>uint16</code> variable called <code>i</code> and then looping through each letter of <code>ch</code>, which is equal to the string you enter when invoking the function, until you reach the last letter of <code>ch</code>, and by that point <code>i</code> will be equal to the amount of characters in <code>ch</code>. You can see the code behind the <code>strlength</code> function in <code>/inc/strUtils.c</code> or below:
+
+    uint16 strlength(string ch)
+    {
+            uint16 i = 1;
+            while(ch[i++]);  
+            return --i;
+    }
+
+### strEql
+
+The strEql is a very powerful, simple and effective function contained in <code>stringUtils.c</code> and declared in <code>stringUtils.h</code>. It is used to compare two strings and returns <code>1</code> when they are equal and <code>0</code> if they are not equal.
+
+**this section is not finished**
