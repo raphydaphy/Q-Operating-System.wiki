@@ -73,7 +73,7 @@ The clearLine function clears the specified line.
 
 ### updateCursor
 
-updateCursor is used to make sure that the cursor is at the current position defined by <code>cursorX</code> and <code>cursorY</code>.
+updateCursor is used to make sure that the cursor is at the current position defined by <code>cursorX</code> and <code>cursorY</code>. All processes in Q OS have access to the <code>cursorX</code> and <code>cursorY</code> values, so they should not be overused or all the processes will cease to work due to the cursor moving at unexpected times.
 
 ### clearScreen
 
