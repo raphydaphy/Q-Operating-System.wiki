@@ -2,6 +2,10 @@ Here you can find a list of recent changes in the code for Q OS that is availabl
 
 Every day that changes are made to the Q OS code is considered an Update. So Update 1 would be the first day of development and Update 3843 would be the 3843rd day. A decimal point after an update number indicates a patch made the same day as a Update. So Update 3.4 would be the 4th patch made on the 3rd day, and Update 38431.483 would be the 483rd patch on the 38431st day.
 
+**Update 3.1**
+* All the header files in /inc/ now have there own respective .c files for better code managment
+* The code is now a lot easier to read due to having .c and .h files for all the /inc/ header files
+
 **Update 3**
 * Fixed the issue with users being able to delete the command prompt line, <code>Q-Kernel>  </code>
 
