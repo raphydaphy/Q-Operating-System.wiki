@@ -1,4 +1,4 @@
-Welcome to the Q OS Wiki!
+Welcome to the Q OS Rewrite Wiki!
 
 Here you can find information about my Q OS Project such as recent changes and instructions on how to run Q OS on your own system.
 
