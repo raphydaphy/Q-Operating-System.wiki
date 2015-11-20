@@ -54,7 +54,7 @@ This is one of the simplest functions in Q OS at the moment with the sole purpos
 
 Because strlength returns an integer, you can use it to set any integer type variable to the length of the string you are assessing. For this usage, you will need to create or use a pre-existing integer to store the length of the string you want to evaluate and you will need to use a pre-existing string type variable to assess the length of. Assuming we want to find the length of <code>myAwesomeString</code> and store it in the integer value <code>aCoolInt</code> which does not already exist, we can simply enter this line of code: <code>uint8 aCoolInt = strlength(myAwesomeString);</code>.
 
-The strlength function works by creating a <code>uint16</code> variable called <code>i</code> and then looping through each letter of <code>ch</code>, which is equal to the string you enter when invoking the function, until you reach the last letter of <code>ch</code>, and by that point <code>i</code> will be equal to the amount of characters in <code>ch</code>. You can see the code behind the <code>strlength</code> function in <code>/inc/strUtils.c</code> or below:
+The strlength function works by creating a <code>uint16</code> variable called <code>i</code> and then looping through each letter of <code>ch</code>, which is equal to the string you enter when invoking the function, until you reach the last letter of <code>ch</code>, and by that point <code>i</code> will be equal to the amount of characters in <code>ch</code>. You can see the code behind the <code>strlength</code> function in <code>/inc/stringUtils.c</code> or below:
 
     uint16 strlength(string ch)
     {
