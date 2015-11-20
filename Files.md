@@ -1,4 +1,4 @@
-There are a number of different C files in the master branch of Q OS at the moment. Although this is subject to change at any point due to refactoring or to enable easier development, it is currently not very well defined where different parts of code should be put. In this section we will discuss each file in the Q OS master branch and what should be written into it. We will only go over .c files because there respective .h versions are only to be used to define the functions and variables that are used within the .c counterpart. The .asm and .ld  files should not be modified unless new files are added or a major part of the kernel is rewritten.
+There are a number of different C files in the master branch of Q OS at the moment. Although this is subject to change at any point due to re-factoring or to enable easier development, it is currently not very well defined where different parts of code should be put. In this section we will discuss each file in the Q OS master branch and what should be written into it. We will only go over .c files because there respective .h versions are only to be used to define the functions and variables that are used within the .c counterpart. The .asm and .ld  files should not be modified unless new files are added or a major part of the kernel is rewritten.
 
 # assemblyFunctions.c
 
@@ -65,3 +65,11 @@ The need to modify this file is not very great currently as it provides all the 
 # timer.c
 
 The name of this file might seem self explanatory, and it mostly is, however it is not a file where functions should be written, for example, to create a system wide clock that tells the user what the time is. This file is specifically for handling CPU Clock Updates and is currently based on JamesM's kernel development tutorials.
+
+# paging.c
+
+# orderedArray.c
+
+# kheap.c
+
+# initrd.c
