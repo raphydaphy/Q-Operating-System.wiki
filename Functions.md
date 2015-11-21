@@ -4,22 +4,22 @@ If you are writing a new function for Q OS in a forked version of the master bra
 
 # strlength
 
-This is one of the simplest functions in Q OS at the moment with the sole purpose of returning the length of the specified string. It is declared in <code>stringUtils.h</code> and initialised in <code>stringUtils.c</code>. To use the function, simply use <code>strlength(string ch)</code>, replacing <code>string ch</code> with the string you want to get the length of. For example, to get the length of a string called <code>myString</code> which must be previously declared and initialised, you can use <code>strlength(myString);</code>. To get the length of a string that you want to hard code into the output, you can for example do this: <code>strlength("This is the string that we will get the length of");</code>. There is little purpose in doing this because you can just specify the length of the string if it will always be the same, but it works nevertheless.
+This is one of the simplest functions in Q OS at the moment with the sole purpose of returning the length of the specified string. It is declared in stringUtils.h and initialised in stringUtils.c. To use the function, simply use `strlength(string)`, replacing `string` with the string you want to get the length of. For example, to get the length of a string called `myString` which must be previously declared and initialised, you can use `strlength(myString);`. To get the length of a string that you want to hard code into the output, you can for example do this: `strlength("This is the string that we will get the length of");`. There is little purpose in doing this because you can just specify the length of the string if it will always be the same, but it works nevertheless.
 
-Because strlength returns an integer, you can use it to set any integer type variable to the length of the string you are assessing. For this usage, you will need to create or use a pre-existing integer to store the length of the string you want to evaluate and you will need to use a pre-existing string type variable to assess the length of. Assuming we want to find the length of <code>myAwesomeString</code> and store it in the integer value <code>aCoolInt</code> which does not already exist, we can simply enter this line of code: <code>uint8 aCoolInt = strlength(myAwesomeString);</code>.
+Because strlength returns an integer, you can use it to set any integer type variable to the length of the string you are assessing. For this usage, you will need to create or use a pre-existing integer to store the length of the string you want to evaluate and you will need to use a pre-existing string type variable to assess the length of. Assuming we want to find the length of `myAwesomeString` and store it in the integer value `aCoolInt` which does not already exist, we can simply enter this line of code: `uint16 aCoolInt = strlength(myAwesomeString);`.
 
-The strlength function works by creating a <code>uint16</code> variable called <code>i</code> and then looping through each letter of <code>ch</code>, which is equal to the string you enter when invoking the function, until you reach the last letter of <code>ch</code>, and by that point <code>i</code> will be equal to the amount of characters in <code>ch</code>. You can see the code behind the <code>strlength</code> function in <code>/inc/stringUtils.c</code> or below:
+The strlength function works by creating a `uint16` variable called `i` and then looping through each letter of `ch`, which is equal to the string you enter when invoking the function, until you reach the last letter of `ch`, and by that point `i` will be equal to the amount of characters in `ch`. You can see the code behind the `strlength` function in /inc/stringUtils.c or below:
 
     uint16 strlength(string ch)
     {
-            uint16 i = 1;
-            while(ch[i++]);  
-            return --i;
+        uint16 i = 1;
+        while(ch[i++]);  
+        return --i;
     }
 
 # strEql
 
-The strEql is a very powerful, simple and effective function contained in <code>stringUtils.c</code> and declared in <code>stringUtils.h</code>. It is used to compare two strings and returns <code>1</code> when they are equal and <code>0</code> if they are not equal.
+The strEql is a very powerful, simple and effective function contained in stringUtils.c and declared in stringUtils.h. It is used to compare two strings and returns `true` when they are equal and `false` if they are not equal.
 
 # clearLine
 
@@ -27,7 +27,7 @@ The clearLine function clears the specified line.
 
 # updateCursor
 
-updateCursor is used to make sure that the cursor is at the current position defined by <code>cursorX</code> and <code>cursorY</code>. All processes in Q OS have access to the <code>cursorX</code> and <code>cursorY</code> values, so they should not be overused or all the processes will cease to work due to the cursor moving at unexpected times.
+updateCursor is used to make sure that the cursor is at the current position defined by `cursorX` and `cursorY`. All processes in Q OS have access to the `cursorX` and `cursorY` values, so they should not be overused or all the processes will cease to work due to the cursor moving at unexpected times.
 
 # clearScreen
 
@@ -39,23 +39,28 @@ The scrollUp command moves the text on the screen up by the amount of lines spec
 
 # newLineCheck
 
-This function just checks if the cursor is off the screen, and if it is then it executes <code>scrollUp(1)</code> to move the text up one line.
+This function just checks if the cursor is off the screen, and if it is then it executes `scrollUp(1)` to move the text up one line.
 
 # printch
 
-This function is used to print a single character to the screen. It has two required inputs and can be used like this: <code>printch('A',0x0F);</code>. Writing that exact code would print the letter A in white at the current position of the cursor, which you can modify by changing the values of <code>cursorX</code> and <code>cursorY</code>.
+This function is used to print a single character to the screen. It has two required inputs and can be used like this: `printch('A', 0x0F);`. Writing that exact code would print the letter A in white at the current position of the cursor, which you can modify by changing the values of `cursorX` and `cursorY`.
 
 # print
 
-The print function can be used to print any amount of characters to the screen in the colour you want. It is invoked using: <code>print("Enter some text to print to the screen",0x3A);<.code>. That example would print <code>Enter some text to print to the screen</code> at the current cursorX and cursorY position in the hexadecimal colour 0x3A. You can specify any 8-bit hex colour and also any text you want.
+The print function can be used to print any amount of characters to the screen in the colour you want. It is invoked using: `print("Enter some text to print to the screen", 0x3A);`. That example would print `Enter some text to print to the screen` at the current cursorX and cursorY position in the hexadecimal colour `0x3A`. You can specify any 8-bit hex colour and also any text you want.
 
-The <code>print</code> function theoretically supports any characters in the current Unicode character subset but some may display differently on different systems.
+The print function theoretically supports any characters in the current Unicode character subset but some may display differently on different systems.
 
 # readStr
 
-Used to get input from the end user in a text based form, <code>readStr()</code> will initiate a blinking cursor and allow the user to type using an attached keyboard and receive input on the screen. <code>readStr()</code> returns a string output, so you can, for example, use: <code>string myCoolString = readStr();</code> to create a string variable called <code>myCoolString</code> that is equal to whatever the user types. 
+Used to get input from the end user in a text based form, `readStr(string, uint32)` will initiate a blinking cursor and allow the user to type using an attached keyboard and receive input on the screen. `readStr(string, uint32)` returns a string output, so you can, for example, use:
+```
+string myCoolString;
+readStr(myCoolString, strlength(myCoolString));
+```
+to create a string variable called `myCoolString` that is equal to whatever the user types. 
 
-If you set the <code>writing</code> variable to <code>1</code> before running the <code>readStr();</code> function, the enter key will have a different functionality, creating new lines instead of finishing executing the command and returning the output into the specified string if applicable. When <code>writing</code> is equal to <code>1</code>, the only way to exit the <code>readStr();</code> function is by pressing the Control key.
+If you set the `writing` variable to `true` before running the `readStr(string, uint32)` function, the enter key will have a different functionality, creating new lines instead of finishing executing the command and returning the output into the specified string if applicable. When `writing` is equal to true, the only way to exit the `readStr(string, uint32)` function is by pressing the Control-Z or Escape key.
 
 # inportb
 
