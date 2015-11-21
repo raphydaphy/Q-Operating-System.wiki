@@ -5,34 +5,35 @@ Every day that changes are made to the Q OS code is considered an Update. So Upd
 **Update 4**
 * Merged plankp's fork of Q OS with the master branch to add keybinds and shortcuts
 * US Keyboards now support using the shift keys to make letters in CAPS
+* `qemu` works again
 
 **Update 3.2**
 * Completely Non-Functional OS Bug Fixed
-* You must run the OS in <code>virtualbox</code> or direct through a bootloader (not present in master branch), <code>qemu</code> is broken for no apparent reason
+* You must run the OS in `virtualbox` or direct through a bootloader (not present in master branch), `qemu` is broken for no apparent reason
 * Most filenames have been changed for much better readability, for example string.h is now stringUtils.h
 
 **Update 3.1**
-* All the header files in /inc/ now have there own respective .c files for better code managment
-* The code is now a lot easier to read due to having .c and .h files for all the /inc/ header files
+* All the header files in `/inc/` now have there own respective .c files for better code managment
+* The code is now a lot easier to read due to having .c and .h files for all the `/inc/` header files
 
 **Update 3**
-* Fixed the issue with users being able to delete the command prompt line, <code>Q-Kernel>  </code>
+* Fixed the issue with users being able to delete the command prompt line, `Q-Kernel>  `
 
 **Update 2.2**
-* When clearing the screen using the <code>clear</code> or <code>clear -i</code>, or by exiting the Writer interface by pressing Control, the entire screen is now cleared where before the 25th line was not cleared and was also very difficulty to modify and write text on in the Writer interface.
+* When clearing the screen using the `clear` or `clear -I`, or by exiting the Writer interface by pressing Control, the entire screen is now cleared where before the 25th line was not cleared and was also very difficulty to modify and write text on in the Writer interface.
 * There is now a new interface for the Writer text editor that includes a similar header to the Welcome to Q OS screen
 
 
 **Update 2.1**
-* The arrow key navigation in the <code>writer</code> interface is now fixed for up and down navigation.
-* Added new operand to the <code>clear</code> command so that <code>clear -i</code> will now clear the screen but still show the Welcome to Q OS text.
-* Fixed the help dialog to include the new <code>writer</code> command.
+* The arrow key navigation in the `writer` interface is now fixed for up and down navigation.
+* Added new operand to the `clear` command so that `clear -I` will now clear the screen but still show the Welcome to Q OS text.
+* Fixed the help dialog to include the new `writer` command.
 
 **Update 2**
-* The <code>nano</code> command has been replaced by <code>writer</code>.
-* The <code>writer</code> window is meant to display the contents it had when you last used it but this dosen't seem to be a very reliable feature right now...
+* The `nano` command has been replaced by `writer`.
+* The `writer` window is meant to display the contents it had when you last used it but this dosen't seem to be a very reliable feature right now...
 * New colour scheme.
-* New <code>clear</code> command.
+* New `clear` command.
 
 **Update 1.3**
 * The Q Kernel command prompt now shows after closing a nano session using the Control key.
