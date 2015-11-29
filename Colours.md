@@ -16,10 +16,9 @@ Number | Colour
 7| Light Grey
 8| Dark Grey
 9| Lighter Blue
-A| Green?
+A| Green
 B| Cyan
 C| Bright Red
 D| Magenta
-E| Yellow/ Green (I have color blind some one fix this...)
+E| Yellow
 F| White
-
