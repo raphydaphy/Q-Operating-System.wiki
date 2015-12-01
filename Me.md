@@ -53,7 +53,7 @@ The entire list of categories and sub categories is shown below.
 21. Noun Time
 22. Noun Tops
 
-**Verb Categories
+**Verb Categories**
 
 1. Verb Body
 2. Verb Change
