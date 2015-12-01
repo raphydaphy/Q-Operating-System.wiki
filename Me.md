@@ -18,7 +18,7 @@ There are a few main categorises of words that `Me` sorts apart and they are lis
 6. Interjection
 7. Preposition
 8. Conjunction
-9 Pronoun
+9. Pronoun
 
 As you can see, the main categories are pretty simple and easy to understand, at least for us humans. For a computer, being able to sort words just into these categories is a huge task. You might think it is easier, or harder, to sort between all the sub-categories that `Me` also needs to sort words into.
 
