@@ -2,6 +2,16 @@ Here you can find a list of recent changes in the code for Q OS that is availabl
 
 Every day that changes are made to the Q OS code is considered an Update. So Update 1 would be the first day of development and Update 3843 would be the 3843rd day. A decimal point after an update number indicates a patch made the same day as a Update. So Update 3.4 would be the 4th patch made on the 3rd day, and Update 38431.483 would be the 483rd patch on the 38431st day.
 
+**Update 5**
+* Q OS has a virtual assistant that does basically nothing so far
+* You can calculate things using the `calc` command
+* `calc` now supports float numbers
+* You can use `cat` to print files to the screen
+* The `files` command lists the files on your computer
+* Typing `hi` prints `Hi` in the terminal log
+* You can restart, shutdown and halt your computer using the `system` command
+* The `writer` application now supports arrow key and Ctrl-keybind based navigation
+
 **Update 4**
 * Merged plankp's fork of Q OS with the master branch to add keybinds and shortcuts
 * US Keyboards now support using the shift keys to make letters in CAPS
