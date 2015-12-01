@@ -69,3 +69,15 @@ This is a complex function that will return the value in a port that you specify
 # outportb
 
 This is a assembly based function that lets you put data into a specified port.
+
+# getTime
+int **getTime**(strings **args**);
+
+## Description
+Return the current time value as _int_ from argument passed. Accepted arguments:
+* year   - Return current year
+* month  - Return current month (NYI)
+* day    - (NYI)
+* hour   - (NYI)
+* minute - (NYI)
+* second - (NYI)
