@@ -30,32 +30,32 @@ The entire list of categories and sub categories is shown below.
 
 **Noun Categories**
 
-1. Noun_Act
-2. Noun_Animal
-3. Noun_Artifact
-4. Noun_Attribute
-5. Noun_Body
-6. Noun_Cognition
-7. Noun_Communication
-8. Noun_Event
-9. Noun_Feeling
-10. Noun_Food
-11. Noun_Group
-12. Noun_Location
-13. Noun_Motive
-14. Noun_Object
-15. Noun_Person
-16. Noun_Quantity
-17. Noun_Relation
-18. Noun_Shape
-19. Noun_State
-20. Noun_Substance
-21. Noun_Time
-22. Noun_Tops
+1. Noun Act
+2. Noun Animal
+3. Noun Artifact
+4. Noun Attribute
+5. Noun Body
+6. Noun Cognition
+7. Noun Communication
+8. Noun Event
+9. Noun Feeling
+10. Noun Food
+11. Noun Group
+12. Noun Location
+13. Noun Motive
+14. Noun Object
+15. Noun Person
+16. Noun Quantity
+17. Noun Relation
+18. Noun Shape
+19. Noun State
+20. Noun Substance
+21. Noun Time
+22. Noun Tops
 
 **Verb Categories
 
-1. Verb_Body
+1. Verb Body
 2. Verb Change
 3. Verb Cognition
 4. Verb Communication
