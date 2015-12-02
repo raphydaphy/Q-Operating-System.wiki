@@ -1,7 +1,8 @@
 ###Not Checked
 
 ###In Progress
-- list (`.c`&`.h`)
+- list.c
+- initrd.c
 
 ###Needs Final Review
 
