@@ -1,7 +1,7 @@
 ###Not Checked
 
 ###In Progress
-- list.c
+- list.c - plankp & Pvanduyse
 - initrd.c
 
 ###Needs Final Review
