@@ -25,6 +25,7 @@
 
 ###In Progress
 - initrd.c
+- calc.c - plankp
 
 ###Needs Final Review
 
