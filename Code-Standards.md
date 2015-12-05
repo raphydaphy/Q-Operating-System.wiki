@@ -1,5 +1,7 @@
 In Q OS Code, we try to keep similar standard practices across all files. To help do this, we have made this page to clarify how things should be formatted. Please get permission from @raphydaphy if you want to modify this page because it provides an important definition of how code should be formatted.
 
+If you find code in Q OS that does not comply to these standards, please modify the code if possible and submit a pull-request so your changes are reflected in the `master` Q OS branch.
+
 ## If/Else Statements
 
 Normal If/Else statements should be formatted like shown below.
