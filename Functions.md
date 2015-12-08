@@ -24,14 +24,14 @@ The strlength function works by creating a `uint16` variable called `i` and then
 
 ***
 
-# strEql
-bool **strEql**(string **ch1**,string **ch2**);
+# streql
+bool **streql**(string **ch1**,string **ch2**);
 
 ### Description
-The strEql is a very powerful, simple and effective function contained in stringUtils.c and declared in stringUtils.h. It is used to compare two strings and returns `true` when they are equal and `false` if they are not equal. Usage:
+The streql is a very powerful, simple and effective function contained in stringUtils.c and declared in stringUtils.h. It is used to compare two strings and returns `true` when they are equal and `false` if they are not equal. Usage:
 ```C
 int main(){
-    if(strEql("Foo","Bar"))
+    if(streql("Foo","Bar"))
     {
        print("Foo is equal");
        return 1;
