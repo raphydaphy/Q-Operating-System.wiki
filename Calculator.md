@@ -24,7 +24,6 @@ Here is how you would call the function:
 ```
 YOU WILL RECEIVE A DIVIDING BY ZERO MESSAGE!!!
 
-----------------------
 | operand | function |
 ----------|-----------
 + | Addition
