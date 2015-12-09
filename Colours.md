@@ -1,6 +1,20 @@
-To use colours when printing text to the screen in Q OS, simply have this `0x0F` in the end of `print()` statement. Example:
+To use colours when printing text to the screen in Q OS, simply have this `0x9F` in the end of `print()` statement. Example:
 
-    print("Hi :+1:", 0x0F);
+    print("Hi :+1:", 0x9F);
+
+As of Q OS 0.06+, you are now able to just do this when you want to use the default color scheme (0x9F):
+
+    print("Hi :+1:", white);
+
+Likewise, you can do the following things to use the respective color:
+
+    print("Hi :+1:", );
+    print("Hi :+1:", );
+    print("Hi :+1:", );
+    print("Hi :+1:", );
+    print("Hi :+1:", );
+    print("Hi :+1:", );
+
 
 The colours can be customized as needed. But first, understanding the anatomy of the colour code is important (Need refinements). The part that we are going to look at is the last 2 Hexadecimal digit. The first one will tell the terminal to colour the background (In the example, the background will be black). The second will tell the terminal to colour the text (In the example, white). Here is the colour codes:
 
