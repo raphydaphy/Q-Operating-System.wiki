@@ -10,7 +10,11 @@ Here will be examples of what you can do:
 calc 10:a
 ```
 
-In this case, `a` is assigned to the value `10`. Note that variables can be `[a-zA-Z]`.
+In this case, `a` is assigned to the value `10`. Note that variables can be `[a-zA-Z]`. Think you got the hang of it?
+Try to solve this:
+```
+calc (4:a)(a):a
+```
 
 Here is how macros work:
 ```
@@ -23,6 +27,9 @@ Here is how you would call the function:
 [guaranteed error]
 ```
 YOU WILL RECEIVE A DIVIDING BY ZERO MESSAGE!!!
+
+An interesting fact about macros is that they can also be used as variables.
+For example the variable `Pi` and `e` are used via `calc [Pi]`
 
 | operand | function |
 ----------|-----------
