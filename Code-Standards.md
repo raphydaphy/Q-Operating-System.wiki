@@ -27,7 +27,7 @@ The other important thing to note in the formatting is that `{` and `}` symbols 
 
 The reason that we write code like this for `if`/`else`/`else if` statements is to maintain a similar formatting style across all our `if`/`else`/`else if` statements and to allow easy readability of your code.
 
-It is also important to note that these formatting principals for `if` statement's apply to all statement's such as this. This includes `for`, while`, `if`, `else` and `else if`.
+It is also important to note that these formatting principals for `if` statement's apply to all statement's such as this. This includes `for`, `while`, `if`, `else` and `else if`.
 
 ## Comments
 
