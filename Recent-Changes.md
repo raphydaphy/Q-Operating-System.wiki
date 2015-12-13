@@ -4,6 +4,15 @@ Every day that changes are made to the Q OS code is considered an Update. So Upd
 
 Turns out we are really bad at managment so the update numbers are just random integers
 
+**Update -DEC/12/2015**
+* Notorious `unhandled interrupt: 13` on _*Oracle Virtualbox*_ has been fixed
+* Default UI is changed from black & white console screen to BSOD style! :smile: 
+* Different naming convention in terms of some variables
+* Added message boxes or dialogue boxes for different purposes
+* Finally proper box drawing characters
+* Bug fixes and enhancements on data types
+* Updated `Manual.txt` and wiki
+
 **Update 5**
 * Q OS has a virtual assistant that does basically nothing so far
 * You can calculate things using the `calc` command
