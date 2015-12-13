@@ -1,8 +1,8 @@
 Here you can find a list of recent changes in the code for Q OS that is available by downloading the repository or using the Clone in Desktop feature in GitHub.
 
-Every day that changes are made to the Q OS code is considered an Update. So Update 1 would be the first day of development and Update 3843 would be the 3843rd day. A decimal point after an update number indicates a patch made the same day as a Update. So Update 3.4 would be the 4th patch made on the 3rd day, and Update 38431.483 would be the 483rd patch on the 38431st day.
+~~Every day that changes are made to the Q OS code is considered an Update. So Update 1 would be the first day of development and Update 3843 would be the 3843rd day. A decimal point after an update number indicates a patch made the same day as a Update. So Update 3.4 would be the 4th patch made on the 3rd day, and Update 38431.483 would be the 483rd patch on the 38431st day.~~
 
-Turns out we are really bad at managment so the update numbers are just random integers
+The update numbers should be the date when the changelog is written.
 
 **Update -DEC/12/2015**
 * Notorious `unhandled interrupt: 13` on _**Oracle Virtualbox**_ has been fixed
