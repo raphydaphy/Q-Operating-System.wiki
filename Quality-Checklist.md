@@ -1,18 +1,7 @@
 ###Not Checked
-- README.md
-- LICENSE
-- Makefile
-- compiling.md
-- downloads.md
-- initrd.md
-- Manual.txt
-- Sample.txt
 - make_initrd.c
-- boot.s
-- build.sh
 - kernel.asm
 - kernel.c
-- link.id
 - multiboot.h
 - calc.c
 - calc.h
@@ -31,3 +20,15 @@
 
 ###Complete
 - list.c - plankp & Pvanduyse
+
+###Ignored
+- README.md
+- LICENSE
+- Makefile
+- compiling.md
+- downloads.md
+- initrd.md
+- Manual.txt
+- Sample.txt
+- build.sh
+- link.ld
