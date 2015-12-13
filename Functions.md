@@ -2,19 +2,18 @@ In this section each of the functions in Q OS are described in detail so that de
 
 If you are writing a new function for Q OS in a forked version of the master branch, please create a subsection here that goes into detail about what your function does, how to use it and (briefly), why it works.
 
-
-# strlength
-uint16 **strlength**(string **ch**);
+# strlen
+uint16 **strlen**(string **ch**);
 
 ### Description
-This is one of the simplest functions in Q OS at the moment with the sole purpose of returning the length of the specified string. It is declared in stringUtils.h and initialised in stringUtils.c. To use the function, simply use `strlength(string)`, replacing `string` with the string you want to get the length of. For example, to get the length of a string called `myString` which must be previously declared and initialised, you can use `strlength(myString);`. To get the length of a string that you want to hard code into the output, you can for example do this: `strlength("This is the string that we will get the length of");`. There is little purpose in doing this because you can just specify the length of the string if it will always be the same, but it works nevertheless.
+This is one of the simplest functions in Q OS at the moment with the sole purpose of returning the length of the specified string. It is declared in stringUtils.h and initialised in stringUtils.c. To use the function, simply use `strlen(string)`, replacing `string` with the string you want to get the length of. For example, to get the length of a string called `myString` which must be previously declared and initialised, you can use `strlen(myString);`. To get the length of a string that you want to hard code into the output, you can for example do this: `strlen("This is the string that we will get the length of");`. There is little purpose in doing this because you can just specify the length of the string if it will always be the same, but it works nevertheless.
 
-Because strlength returns an integer, you can use it to set any integer type variable to the length of the string you are assessing. For this usage, you will need to create or use a pre-existing integer to store the length of the string you want to evaluate and you will need to use a pre-existing string type variable to assess the length of. Assuming we want to find the length of `myAwesomeString` and store it in the integer value `aCoolInt` which does not already exist, we can simply enter this line of code: `uint16 aCoolInt = strlength(myAwesomeString);`.
+Because strlength returns an integer, you can use it to set any integer type variable to the length of the string you are assessing. For this usage, you will need to create or use a pre-existing integer to store the length of the string you want to evaluate and you will need to use a pre-existing string type variable to assess the length of. Assuming we want to find the length of `myAwesomeString` and store it in the integer value `aCoolInt` which does not already exist, we can simply enter this line of code: `uint16 aCoolInt = strlen(myAwesomeString);`.
 
-The strlength function works by creating a `uint16` variable called `i` and then looping through each letter of `ch`, which is equal to the string you enter when invoking the function, until you reach the last letter of `ch`, and by that point `i` will be equal to the amount of characters in `ch`. You can see the code behind the `strlength` function in /inc/stringUtils.c or below:
+The strlength function works by creating a `uint16` variable called `i` and then looping through each letter of `ch`, which is equal to the string you enter when invoking the function, until you reach the last letter of `ch`, and by that point `i` will be equal to the amount of characters in `ch`. You can see the code behind the `strlen` function in /inc/stringUtils.c or below:
 
 ```C
-    uint16 strlength(string ch)
+    uint16 strlen(string ch)
     {
         uint16 i = 1;
         while(ch[i++]);  
@@ -91,7 +90,7 @@ This function just checks if the cursor is off the screen, and if it is then it 
 This function is used to print a single character to the screen. Writing that exact code would print the letter A in white at the current position of the cursor, which you can modify by changing the values of `cursorX` and `cursorY`. Usage:
 ```C
 int main(){
-    printch('A', 0x0F);
+    printch('A', black);
     return 0;
 }
 ```
@@ -121,18 +120,22 @@ Enter some text to print to the screen"
 ***
 
 # readStr
-void **readStr**(string **buffstr**, uint32 **bufSize**);
+void **readStr**(string **buffstr**, uint32 **bufSize**, bool **isPasswd**);
 
 ### Description
-Used to get input from the end user in a text based form, `readStr(string, uint32)` will initiate a blinking cursor and allow the user to type using an attached keyboard and receive input on the screen. `readStr(string, uint32)` returns a string output.
+Used to get input from the end user in a text based form, `readStr(string, uint32, bool)` will initiate a blinking cursor and allow the user to type using an attached keyboard and receive input on the screen. `readStr(string, uint32, bool)` returns a string output.
 
 to create a string variable called `myCoolString` that is equal to whatever the user types. 
 
-If you set the `writing` variable to `true` before running the `readStr(string, uint32)` function, the enter key will have a different functionality, creating new lines instead of finishing executing the command and returning the output into the specified string if applicable. When `writing` is equal to true, the only way to exit the `readStr(string, uint32)` function is by pressing the Control-Z or Escape key. Usage:
+If you set the `writing` variable to `true` before running the `readStr(string, uint32, bool)` function, the enter key will have a different functionality, creating new lines instead of finishing executing the command and returning the output into the specified string if applicable. When `writing` is equal to true, the only way to exit the `readStr(string, uint32, bool)` function is by pressing the Control-Z or Escape key. Usage:
 
 ```C
 string myCoolString;
-readStr(myCoolString, strlength(myCoolString));
+readStr(myCoolString, strlen(myCoolString), false);
+
+string myPasswdStr;
+// The screen shows up * instead of the actual chars
+readStr(myPasswdStr, strlen(myCoolString), true);
 ```
 Output:
 Function returns no output
@@ -148,8 +151,8 @@ This is a complex function that will return the value in a port that you specify
 
 ```C
   #include "assemblyFunctions.h"
-  int main(){
-    return(inportb (0x70));//Get value from address 0x70
+  int main() {
+    return inportb (0x70);//Get value from address 0x70
   }
 ```
 Output:
@@ -166,8 +169,8 @@ This is a assembly based function that lets you put data into a specified port. 
 
 ```C
   #include "assemblyFunctions.h"
-  int main(){
-    outportb (0x70, 0x0A);//Copy to address
+  int main() {
+    outportb (0x70, 0x0A); //Copy to address
   }
 ```
 Output:
@@ -190,8 +193,8 @@ Return the current time value as _int_ from argument passed. Accepted arguments:
 Usage:
 ```C
   #include "math.h"
-  int main(){
-    print(getTime("year"),0x0F);
+  int main() {
+    print(getTime("year"), black);
   }
 ```
 Output:
