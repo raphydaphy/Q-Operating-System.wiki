@@ -12,6 +12,7 @@ The update numbers should be the date when the changelog is written.
 * Finally proper box drawing characters
 * Bug fixes and enhancements on data types
 * Updated `Manual.txt` and wiki
+* `-Pi`, `-e`, `-sin`, and `-cos` parameters are deprecated
 
 **Update 5**
 * Q OS has a virtual assistant that does basically nothing so far
@@ -41,13 +42,13 @@ The update numbers should be the date when the changelog is written.
 * Fixed the issue with users being able to delete the command prompt line, `Q-Kernel>  `
 
 **Update 2.2**
-* When clearing the screen using the `clear` or `clear -I`, or by exiting the Writer interface by pressing Control, the entire screen is now cleared where before the 25th line was not cleared and was also very difficulty to modify and write text on in the Writer interface.
+* When clearing the screen using the `clear` or `clear -i`, or by exiting the Writer interface by pressing Control, the entire screen is now cleared where before the 25th line was not cleared and was also very difficulty to modify and write text on in the Writer interface.
 * There is now a new interface for the Writer text editor that includes a similar header to the Welcome to Q OS screen
 
 
 **Update 2.1**
 * The arrow key navigation in the `writer` interface is now fixed for up and down navigation.
-* Added new operand to the `clear` command so that `clear -I` will now clear the screen but still show the Welcome to Q OS text.
+* Added new operand to the `clear` command so that `clear -i` will now clear the screen but still show the Welcome to Q OS text.
 * Fixed the help dialog to include the new `writer` command.
 
 **Update 2**
