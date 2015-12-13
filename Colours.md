@@ -23,13 +23,13 @@ The colours can be customized as needed. But first, understanding the anatomy of
 
 Number | Colour
 -------|--------
-0 | Black
+0| Black
 1| Blue
 2| Green
 3| Grey
 4| Red
 5| Purple
-6| Brown?
+6| Brown
 7| Light Grey
 8| Dark Grey
 9| Lighter Blue
