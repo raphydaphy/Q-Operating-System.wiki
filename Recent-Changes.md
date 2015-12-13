@@ -12,7 +12,7 @@ The update numbers should be the date when the changelog is written.
 * Finally proper box drawing characters
 * Bug fixes and enhancements on data types
 * Updated `Manual.txt` and wiki
-* `-Pi`, `-e`, `-sin`, and `-cos` parameters are deprecated
+* `-Pi`, `-e`, `-sin`, and `-cos` parameters in `calc` are deprecated
 
 **Update 5**
 * Q OS has a virtual assistant that does basically nothing so far
