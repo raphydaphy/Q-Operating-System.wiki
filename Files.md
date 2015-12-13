@@ -1,5 +1,8 @@
 There are a number of different C files in the master branch of Q OS at the moment. Although this is subject to change at any point due to re-factoring or to enable easier development, it is currently not very well defined where different parts of code should be put. In this section we will discuss each file in the Q OS master branch and what should be written into it. We will only go over .c files because there respective .h versions are only to be used to define the functions and variables that are used within the .c counterpart. The .asm and .ld files should not be modified unless new files are added or a major part of the kernel is rewritten.
 
+# qdio.h
+Okay... This is not a .c file. However this is like the classy `<stdio.h>`. If you are looking for a function but do not want to take that extra time of searching and digging through (lazy), simply include this file.
+
 # assemblyFunctions.c
 
 Currently a very short and well defined file, assemblyFunctions.c is a file where functions should be written that require assembly-level access to the computer. The two functions currently written there, `inportb` and `outportb` are used to send and receive data from specified ports via `__asm__` to run Assembly code within the C file. These two functions are currently used only to get the current position of the cursor within the Q OS terminal or writer app.
@@ -14,11 +17,13 @@ Anything written in kbDetect.h should have something to do with the keyboard. Th
 
 An example of what is good to put in kbDetect.c would be code that should run under specific circumstances when a specific key is pressed. Although later it is planned to process keypresses in a different way, currently there is a lot of repeated code that can be modified individually for each key to have different functions for specific keys.
 
-# screenUtils.c
+# screenUtils.c / consoleUI.c
 
 screenUtils.c is a good place to put functions that don't belong anywhere else when they don't need a whole new code file to store them in. Any functions to do with the screen, such as the already existing `print(string, int)` and a non existing function that might exist someday, `getLine(uint8)`, should be in screenUtils.c. 
 
 Where the definition of what should be in screenUtils.c becomes more ambiguous is what variables should be initiated there. Currently, all variables that are required in kernel.c or screenUtils.c are currently declared in screenUtils.h and initialized in screenUtils.c. This is a bad practice and we should create a new file such as kernelVariables.h that can be used to declare variables in Update 4 or above.
+
+The file consoleUI.c should only contain functions that do with graphics (ha funny...). Even though the dev team current has not yet created real graphics, they have implemented a `ncurses` like scheme. In fact as of v0.06+, the user interface has been changed to this new Look and Feel. The functions will be more colour or strict text placement oriented.
 
 # stringUtils.c
 
