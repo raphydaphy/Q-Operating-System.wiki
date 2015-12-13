@@ -29,7 +29,7 @@ The file consoleUI.c should only contain functions that do with graphics (ha fun
 
 stringUtils.c is currently a pretty small file but is probably going to become a lot bigger soon because performing operations on strings is a really important part of programming in general and in Q OS we will need to have lots of functions that can be used to quickly perform string operations, which is the purpose of stringUtils.c. 
 
-Any code in stringUtils should be a function, and it should have something to do with modifying strings or performing calculations on them. There are currently only two functions in the file, `strEql(string, string)` and `strlength(string)`. These have very simple purposes as they currently only are able to see if two strings have the same value and to check the length of a string respectively.
+Any code in stringUtils should be a function, and it should have something to do with modifying strings or performing calculations on them. There are currently only two functions in the file, `streql(string, string)` and `strlen(string)`. These have very simple purposes as they currently only are able to see if two strings have the same value and to check the length of a string respectively.
 
 To summarize, f you are adding a new function to stringUtils.c, it should do something with strings - such as get the first x letters of a string and put the value into a second string. This file needs a lot of work currently to add functions that will let us get specific parts of a command entered in the Q Terminal, such as only letters between character 6 and character 10 and many other things.
 
