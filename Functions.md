@@ -84,6 +84,28 @@ This function just checks if the cursor is off the screen, and if it is then it 
 
 ***
 
+# waitUntilKey
+
+### Description
+This function is a varadic function:
+```C
+key_pressed waitUntilKey(amount of keys, key1, key2, ...)
+```
+
+Example from function `messageBox_YN`
+```C
+// First parameter is 3 because there are 3 possible keys
+int val = waitUntilKey(3, 0x15 /*Y*/, 0x31, /*N*/, 0x2E /*C*/);
+switch(val)
+{
+case 0x15: // Y was pressed
+case 0x31: // N was pressed
+case 0x2E: // C was pressed
+}
+```
+
+***
+
 # printch
 
 ### Description
