@@ -10,6 +10,7 @@ The update numbers should be the date when the changelog is written.
 * A stack based virtual machine is integrated
 * Fixes on how `element_t`s are compared
 * The experimental text editor `tedi` is merged into `writer`
+* Change definition of `waitUntilKey(amount of keys, key1, key2, ...)`
 
 **Update -DEC/12/2015**
 * Notorious `unhandled interrupt: 13` on _**Oracle Virtualbox**_ has been fixed
