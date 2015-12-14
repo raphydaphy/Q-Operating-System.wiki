@@ -54,7 +54,7 @@ Foo is not equal
 ### Description
 Really!? Near fully compatible with the major implementations.
 ```C
-// Prints this extremely frequently seen program in black
+// Prints this extremely frequently seen text in black
 printf("Hello, world!");
 ```
 
