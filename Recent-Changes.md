@@ -4,6 +4,13 @@ Here you can find a list of recent changes in the code for Q OS that is availabl
 
 The update numbers should be the date when the changelog is written.
 
+**Update -DEC/13/2015**
+* The `printf` function after sooo long is added
+* Varadic functions are allowed now `stdarg.h`
+* A stack based virtual machine is integrated
+* Fixes on how `element_t`s are compared
+* The experimental text editor `tedi` is merged into `writer`
+
 **Update -DEC/12/2015**
 * Notorious `unhandled interrupt: 13` on _**Oracle Virtualbox**_ has been fixed
 * Default UI is changed from black & white console screen to BSOD style! :smile: 
