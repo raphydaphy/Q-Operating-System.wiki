@@ -49,6 +49,15 @@ Foo is not equal
 
 ***
 
+# printf
+
+### Description
+Really!? Near fully compatible with the major implementations.
+```C
+// Prints this extremely frequently seen program in black
+printf("Hello, world!");
+```
+
 # clearLine
 
 ### Description
