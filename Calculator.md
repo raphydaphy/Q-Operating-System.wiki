@@ -54,3 +54,4 @@ Predefined Functions:
 * csc
 * floor
 * ceil
+* rand
