@@ -13,12 +13,12 @@ Because strlength returns an integer, you can use it to set any integer type var
 The strlength function works by creating a `uint16` variable called `i` and then looping through each letter of `ch`, which is equal to the string you enter when invoking the function, until you reach the last letter of `ch`, and by that point `i` will be equal to the amount of characters in `ch`. You can see the code behind the `strlen` function in /inc/stringUtils.c or below:
 
 ```C
-    uint16 strlen(string ch)
-    {
-        uint16 i = 1;
-        while(ch[i++]);  
-        return --i;
-    }
+uint16 strlen(string ch)
+{
+    uint16 i = 1;
+    while(ch[i++]);  
+    return --i;
+}
 ```
 
 ***
@@ -29,7 +29,8 @@ bool **streql**(string **ch1**,string **ch2**);
 ### Description
 The streql is a very powerful, simple and effective function contained in stringUtils.c and declared in stringUtils.h. It is used to compare two strings and returns `true` when they are equal and `false` if they are not equal. Usage:
 ```C
-int main(){
+int main()
+{
     if(streql("Foo","Bar"))
     {
        print("Foo is equal");
@@ -120,7 +121,8 @@ case 0x2E: // C was pressed
 ### Description
 This function is used to print a single character to the screen. Writing that exact code would print the letter A in white at the current position of the cursor, which you can modify by changing the values of `cursorX` and `cursorY`. Usage:
 ```C
-int main(){
+int main()
+{
     printch('A', black);
     return 0;
 }
@@ -150,23 +152,17 @@ Enter some text to print to the screen"
 
 ***
 
-# readStr
-void **readStr**(string **buffstr**, uint32 **bufSize**, bool **isPasswd**);
+# readstr
+string **readStr**();
 
 ### Description
-Used to get input from the end user in a text based form, `readStr(string, uint32, bool)` will initiate a blinking cursor and allow the user to type using an attached keyboard and receive input on the screen. `readStr(string, uint32, bool)` returns a string output.
-
-to create a string variable called `myCoolString` that is equal to whatever the user types. 
-
-If you set the `writing` variable to `true` before running the `readStr(string, uint32, bool)` function, the enter key will have a different functionality, creating new lines instead of finishing executing the command and returning the output into the specified string if applicable. When `writing` is equal to true, the only way to exit the `readStr(string, uint32, bool)` function is by pressing the Control-Z or Escape key. Usage:
+Used to get input from the end user in a text based form, `readstr()` will initiate a blinking cursor and allow the user to type using an attached keyboard and receive input on the screen. `readstr()` returns a string output. Usage:
 
 ```C
-string myCoolString;
-readStr(myCoolString, strlen(myCoolString), false);
+string myCoolString = readstr();
 
-string myPasswdStr;
 // The screen shows up * instead of the actual chars
-readStr(myPasswdStr, strlen(myCoolString), true);
+string myPasswdStr = readpasswd();
 ```
 Output:
 Function returns no output
@@ -181,10 +177,12 @@ Read a single 8-bit I/O port.
 This is a complex function that will return the value in a port that you specify. Usage:
 
 ```C
-  #include "assemblyFunctions.h"
-  int main() {
-    return inportb (0x70);//Get value from address 0x70
-  }
+#include "assemblyFunctions.h"
+int main()
+{
+    //Get value from address 0x70
+    return inportb (0x70);
+}
 ```
 Output:
 This function will return whatever value is in that I/O port
@@ -199,10 +197,11 @@ Write a single 8-bit I/O port.
 This is a assembly based function that lets you put data into a specified port. Usage:
 
 ```C
-  #include "assemblyFunctions.h"
-  int main() {
-    outportb (0x70, 0x0A); //Copy to address
-  }
+#include "assemblyFunctions.h"
+int main() {
+    //Copy to address
+    outportb (0x70, 0x0A);
+}
 ```
 Output:
 Function returns no output
@@ -223,10 +222,11 @@ Return the current time value as _int_ from argument passed. Accepted arguments:
 
 Usage:
 ```C
-  #include "math.h"
-  int main() {
-    print(getTime("year"), black);
-  }
+#include "math.h"
+int main()
+{
+    printf("%d", getTime("year"));
+}
 ```
 Output:
 ```
