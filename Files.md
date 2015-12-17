@@ -9,13 +9,9 @@ Currently a very short and well defined file, assemblyFunctions.c is a file wher
 
 Although unlikely, if any functions you are writing require the usage of `__asm__` then they should be written directly in assemblyFunctions.c and declared in assemblyFunctions.h.
 
-# kbDetect.c
+# keyboard.c
 
-kbDetect.c is _the_ longest file in Q OS at the moment due to a extensive <code>switch case</code> statement which should be replaced by an array lookup however I (Raph) am unsure of how to implement this. If someone else could create some code for this in a fork I'd really appreciate it, but otherwise I will try to learn about array lookups.
-
-Anything written in kbDetect.h should have something to do with the keyboard. There is only one function there at the moment, `readStr(string, uint32)`. This function is used numerous times in kernel.c to get input from the user. It is potentially the most important function in Q OS at the moment.
-
-An example of what is good to put in kbDetect.c would be code that should run under specific circumstances when a specific key is pressed. Although later it is planned to process keypresses in a different way, currently there is a lot of repeated code that can be modified individually for each key to have different functions for specific keys.
+This file is in charge of mapping keyboard to IRQ1. It is also the file where functions for read from console is. It should be pretty straight forward...
 
 # screenUtils.c / consoleUI.c
 
