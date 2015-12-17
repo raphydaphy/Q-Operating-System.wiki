@@ -152,11 +152,11 @@ Enter some text to print to the screen"
 
 ***
 
-# readstr
-string **readStr**();
+# readstr and readpasswd
+string **readstr**(); string **readpasswd**();
 
 ### Description
-Used to get input from the end user in a text based form, `readstr()` will initiate a blinking cursor and allow the user to type using an attached keyboard and receive input on the screen. `readstr()` returns a string output. Usage:
+Used to get input from the end user in a text based form, both functions will initiate a blinking cursor and allow the user to type using an attached keyboard and receive input on the screen. Both functions returns a string output. Usage:
 
 ```C
 string myCoolString = readstr();
