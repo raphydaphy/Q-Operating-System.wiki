@@ -147,7 +147,7 @@ print("Enter some text to print to the screen", 0x3A);
 ```
 Output:
 ```
-Enter some text to print to the screen"
+Enter some text to print to the screen
 ```
 
 ***
